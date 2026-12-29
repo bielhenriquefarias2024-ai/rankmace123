@@ -1,0 +1,11 @@
+coracoes-por-posicao: 1
+dash:
+  forca: 1.6
+  cooldown-segundos: 5
+pulo-duplo:
+  top1: 1.15
+  top2: 1.0
+  top3: 0.85
+  top4: 0.7
+# apaga qualquer maça que não seja uma das 4 do ranking
+apagar-outras-macas: true

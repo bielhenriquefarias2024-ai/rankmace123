@@ -1,0 +1,16 @@
+name: RankMace
+version: 1.0.0
+main: me.rankmace.RankMace
+api-version: '1.21.11'
+commands:
+  rank:
+    description: Mostra sua posição
+  top:
+    description: Mostra o Top 10
+  rankadmin:
+    description: Gerencia o ranking
+    usage: /rankadmin set <jogador> <1-10> | /rankadmin remover <jogador>
+    permission: rankmace.admin
+permissions:
+  rankmace.admin:
+    default: op
